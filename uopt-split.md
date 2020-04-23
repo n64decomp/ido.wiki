@@ -1,4 +1,4 @@
-```# Structure: for each compilation unit:
+# Structure: for each compilation unit:
 # .text
 # .rodata
 # .data
@@ -18,12 +18,18 @@ func_0040B62C
 _mcount
 
 0040B750-0040B7D0
+-
+-
+-
+-
+bvectin
+bvectin0
+
+0040B7D0-0040C14C
 1000A000-1000A150
 1000FD30-1000FD31
 -
 feedback-feedback_end
-bvectin
-bvectin0
 S_0040B7D0
 read_feedback_file
 S_0040BAE0
@@ -72,6 +78,7 @@ checkinitbvlivran
 0040F8D0-004120E0
 1000A150-1000A1C4
 1000FD40-1000FDB0
+-
 -
 resetsubdelete #uoptcm.p
 setsubinsert
@@ -1122,4 +1129,4 @@ alloc_scb
 alloc_mark
 alloc_release
 alloc_next_scb
-alloc_resize```
+alloc_resize
