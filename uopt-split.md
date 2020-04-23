@@ -1,4 +1,4 @@
-# Structure: for each compilation unit:
+```# Structure: for each compilation unit:
 # .text
 # .rodata
 # .data
@@ -1130,3 +1130,4 @@ alloc_mark
 alloc_release
 alloc_next_scb
 alloc_resize
+```
